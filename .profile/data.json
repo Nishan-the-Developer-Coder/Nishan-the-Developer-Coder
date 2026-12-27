@@ -1,0 +1,286 @@
+{
+ "key": "d46e47f6",
+ "stars": 3,
+ "contributions": 196,
+ "repos": 11,
+ "followers": 0,
+ "languages": [
+  [
+   "TypeScript",
+   764360
+  ],
+  [
+   "JavaScript",
+   508928
+  ],
+  [
+   "HTML",
+   221861
+  ],
+  [
+   "CSS",
+   113157
+  ],
+  [
+   "Python",
+   704
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 29,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 8,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 6
+ },
+ "pins": [
+  {
+   "name": "Typing-Simulator-Racer",
+   "url": "https://github.com/Nishan-the-Developer-Coder/Typing-Simulator-Racer",
+   "text": "Master touch typing with an elite simulator & racer. Track speeds up to 500 WPM, paste custom text, and race a live pacer in an interactive dark-shade arena.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "trick-ninza",
+   "url": "https://github.com/Nishan-the-Developer-Coder/trick-ninza",
+   "text": "A modern UI website for fast mental calculation tricks.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "fast-math",
+    "math",
+    "math-tricks",
+    "mathematics",
+    "mental-math",
+    "mental-maths",
+    "maths",
+    "maths-quiz",
+    "maths-software",
+    "vanilla-javascript"
+   ]
+  },
+  {
+   "name": "StudyCraft",
+   "url": "https://github.com/Nishan-the-Developer-Coder/StudyCraft",
+   "text": "A perfect web to explore education from quizzes to interactive websites.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "html-css-javascript",
+    "interactive-learning",
+    "study-app",
+    "study-tool",
+    "website"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "StudyCraft",
+   "url": "https://github.com/Nishan-the-Developer-Coder/StudyCraft",
+   "text": "A perfect web to explore education from quizzes to interactive websites.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "html-css-javascript",
+    "interactive-learning",
+    "study-app",
+    "study-tool",
+    "website"
+   ]
+  },
+  {
+   "name": "trick-ninza",
+   "url": "https://github.com/Nishan-the-Developer-Coder/trick-ninza",
+   "text": "A modern UI website for fast mental calculation tricks.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "fast-math",
+    "math",
+    "math-tricks",
+    "mathematics",
+    "mental-math",
+    "mental-maths",
+    "maths",
+    "maths-quiz",
+    "maths-software",
+    "vanilla-javascript"
+   ]
+  },
+  {
+   "name": "Typing-Simulator-Racer",
+   "url": "https://github.com/Nishan-the-Developer-Coder/Typing-Simulator-Racer",
+   "text": "Master touch typing with an elite simulator & racer. Track speeds up to 500 WPM, paste custom text, and race a live pacer in an interactive dark-shade arena.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Nishan-the-Developer-Coder",
+   "url": "https://github.com/Nishan-the-Developer-Coder/Nishan-the-Developer-Coder",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ElementCraft",
+   "url": "https://github.com/Nishan-the-Developer-Coder/ElementCraft",
+   "text": "A website to learn and explore periodic table interactively with interactive flask to make compound elements and quizzes and more and more",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "material-clock",
+   "url": "https://github.com/Nishan-the-Developer-Coder/material-clock",
+   "text": "A Material 3 Expressive clock for Android. Recreation of Google's unshipped research-concept clock, in Jetpack Compose. Real alarms, service-free timers, and a configurable analog widget.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "MD3E-App-Finder",
+   "url": "https://github.com/Nishan-the-Developer-Coder/MD3E-App-Finder",
+   "text": "An AI Powered Platform to Find Best Material Design 3 Expressive Apps in a specific field and compare those apps with filters.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Techy-404-Error-Page",
+   "url": "https://github.com/Nishan-the-Developer-Coder/Techy-404-Error-Page",
+   "text": "A UFO techy themed 404 page",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "terminal-tab",
+   "url": "https://github.com/Nishan-the-Developer-Coder/terminal-tab",
+   "text": ">_",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "android_packages_apps_Aperture",
+   "url": "https://github.com/Nishan-the-Developer-Coder/android_packages_apps_Aperture",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Sigma-Web-Dev-Course",
+   "url": "https://github.com/Nishan-the-Developer-Coder/Sigma-Web-Dev-Course",
+   "text": "Source Code for Sigma Web Development Course",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
