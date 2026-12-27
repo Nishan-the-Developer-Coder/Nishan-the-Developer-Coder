@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "login": "Nishan-the-Developer-Coder",
+  "seed": "#2BB3C0",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "buttons",
+    "stats",
+    "projects",
+    "stack",
+    "streak",
+    "wave",
+    "about",
+    "socials"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "I build interfaces and small useful tools.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "code",
+        "label": "Web Dev"
+      },
+      {
+        "icon": "palette",
+        "label": "Material Design"
+      },
+      {
+        "icon": "brand:opensourcehardware",
+        "label": "Open Source"
+      },
+      {
+        "icon": "network_intelligence",
+        "label": "Vibe coding"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
+        "icon": "code",
+        "label": "Mostly frontend"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:github",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:github",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "trick-ninza",
+      "StudyCraft",
+      "Typing-Simulator-Racer",
+      "MD3E-App-Finder",
+      "ElementCraft",
+      "Techy-404-Error-Page"
+    ],
+    "overrides": {
+      "StudyCraft": {
+        "shape": "cookie12"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:devdotto",
+        "url": "https://dev.to/nishanthedevelopercoder"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true,
+    "shape": "cookie12"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/Nishan-the-Developer-Coder?tab=repositories",
+        "style": "filled"
+      }
+    ]
+  }
+}
