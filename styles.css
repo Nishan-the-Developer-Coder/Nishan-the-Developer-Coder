@@ -1,0 +1,267 @@
+:root {
+  --bg: #f4fbfc;
+  --text: #111e1f;
+  --muted: #394a4c;
+  --accent: #006971;
+  --surface: rgba(255, 255, 255, 0.78);
+  --border: rgba(0, 105, 113, 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c1415;
+    --text: #d7e5e7;
+    --muted: #b8cacc;
+    --accent: #00dbec;
+    --surface: rgba(17, 30, 31, 0.8);
+    --border: rgba(0, 219, 236, 0.22);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0c1415;
+  --text: #d7e5e7;
+  --muted: #b8cacc;
+  --accent: #00dbec;
+  --surface: rgba(17, 30, 31, 0.8);
+  --border: rgba(0, 219, 236, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px 48px;
+}
+
+.toolbar {
+  width: 100%;
+  max-width: 840px;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+}
+
+.theme-toggle button {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font: 600 12px/1 'Segoe UI', Roboto, system-ui, sans-serif;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  opacity: 0.72;
+  transition: background-color 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+}
+
+.theme-toggle button:hover {
+  opacity: 1;
+}
+
+.theme-toggle button[aria-pressed="true"] {
+  background: var(--accent);
+  color: #ffffff;
+  opacity: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle button[aria-pressed="true"] {
+    color: #0c1415;
+  }
+}
+
+:root[data-theme="dark"] .theme-toggle button[aria-pressed="true"] {
+  color: #0c1415;
+}
+
+.profile {
+  width: 100%;
+  max-width: 840px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.profile img {
+  display: block;
+  height: auto;
+}
+
+.row-full {
+  width: 100%;
+  line-height: 0;
+}
+
+.row-full > a {
+  display: block;
+  line-height: 0;
+}
+
+.row-full img {
+  width: 100%;
+}
+
+.row-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.row-buttons a {
+  display: inline-block;
+  line-height: 0;
+  transition: transform 0.15s ease;
+}
+
+.row-buttons a:hover {
+  transform: translateY(-2px);
+}
+
+.row-buttons img {
+  width: auto;
+  max-width: 100%;
+}
+
+.projects-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.projects-grid > a,
+.projects-grid > .card-item {
+  display: block;
+  line-height: 0;
+  transition: transform 0.16s ease;
+}
+
+.projects-grid > a:hover {
+  transform: translateY(-3px);
+}
+
+.projects-grid img {
+  width: 100%;
+}
+
+.row-socials {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  line-height: 0;
+}
+
+.row-socials > .social-slot {
+  display: block;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.row-socials > a.social-slot {
+  transition: transform 0.15s ease;
+}
+
+.row-socials > a.social-slot:hover {
+  transform: scale(1.04);
+}
+
+.row-socials img {
+  width: 100%;
+  height: auto;
+}
+
+.row-credit {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.row-credit a {
+  display: inline-block;
+  line-height: 0;
+  opacity: 0.9;
+  transition: opacity 0.15s ease;
+}
+
+.row-credit a:hover {
+  opacity: 1;
+}
+
+.row-credit img {
+  width: auto;
+  max-width: 100%;
+}
+
+.status-message {
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+  padding: 40px 16px;
+  margin: 0;
+}
+
+.status-message a {
+  color: var(--accent);
+}
+
+.retry-btn {
+  margin-top: 12px;
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: 600 13px/1 'Segoe UI', Roboto, system-ui, sans-serif;
+  padding: 9px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 16px 12px 32px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
