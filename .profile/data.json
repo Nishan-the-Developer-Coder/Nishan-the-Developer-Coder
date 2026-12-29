@@ -1,8 +1,8 @@
 {
- "key": "3b86f416",
+ "key": "1b86cbfa",
  "stars": 3,
- "contributions": 202,
- "repos": 11,
+ "contributions": 204,
+ "repos": 12,
  "followers": 0,
  "languages": [
   [
@@ -113,7 +113,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 29,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 6
  },
  "pins": [
@@ -171,6 +171,33 @@
     "study-tool",
     "website"
    ]
+  },
+  {
+   "name": "ElementCraft",
+   "url": "https://github.com/Nishan-the-Developer-Coder/ElementCraft",
+   "text": "A website to learn and explore periodic table interactively with interactive flask to make compound elements and quizzes and more and more",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "MD3E-App-Finder",
+   "url": "https://github.com/Nishan-the-Developer-Coder/MD3E-App-Finder",
+   "text": "An AI Powered Platform to Find Best Material Design 3 Expressive Apps in a specific field and compare those apps with filters.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Nishan-the-Developer-Coder",
+   "url": "https://github.com/Nishan-the-Developer-Coder/Nishan-the-Developer-Coder",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   }
  ],
  "all": [
@@ -216,6 +243,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "expressive-weather-learn",
+   "url": "https://github.com/Nishan-the-Developer-Coder/expressive-weather-learn",
+   "text": "Beautiful, private weather app for Android with 9 interactive widgets. Material 3 Expressive, no ads, no tracking, no Google services.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   },
   {
