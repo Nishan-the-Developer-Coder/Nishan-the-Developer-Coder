@@ -8,12 +8,12 @@
   "iconFill": true,
   "order": [
     "hero",
+    "wave",
     "buttons",
     "stats",
     "projects",
     "stack",
     "streak",
-    "wave",
     "about",
     "socials"
   ],
@@ -39,7 +39,7 @@
       },
       {
         "icon": "network_intelligence",
-        "label": "Vibe coding"
+        "label": "Vibe coder"
       }
     ]
   },
