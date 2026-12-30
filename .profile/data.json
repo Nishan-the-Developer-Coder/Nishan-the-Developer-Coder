@@ -1,7 +1,7 @@
 {
- "key": "c30d66dd",
+ "key": "4ee1ef6d",
  "stars": 3,
- "contributions": 208,
+ "contributions": 210,
  "repos": 12,
  "followers": 0,
  "languages": [
@@ -11,15 +11,15 @@
   ],
   [
    "JavaScript",
-   519984
+   645850
   ],
   [
    "HTML",
-   223467
+   256924
   ],
   [
    "CSS",
-   117524
+   158010
   ],
   [
    "Python",
@@ -118,7 +118,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 6,
     "day": 30,
     "today": true
    },
@@ -139,7 +139,11 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
-   "topics": []
+   "topics": [
+    "typing",
+    "typing-practice",
+    "website"
+   ]
   },
   {
    "name": "trick-ninza",
@@ -183,7 +187,14 @@
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "chemistry",
+    "chemistry-lab",
+    "periodic-table",
+    "periodic-table-database",
+    "periodic-table-of-elements",
+    "website"
+   ]
   },
   {
    "name": "MD3E-App-Finder",
@@ -192,7 +203,12 @@
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "app",
+    "finder",
+    "material-design-3-expressive",
+    "website"
+   ]
   },
   {
    "name": "Nishan-the-Developer-Coder",
@@ -201,7 +217,10 @@
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
+   "topics": [
+    "profile",
+    "expressive-profile"
+   ]
   }
  ],
  "all": [
@@ -247,7 +266,11 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
-   "topics": []
+   "topics": [
+    "typing",
+    "typing-practice",
+    "website"
+   ]
   },
   {
    "name": "expressive-weather-learn",
@@ -265,7 +288,10 @@
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
+   "topics": [
+    "profile",
+    "expressive-profile"
+   ]
   },
   {
    "name": "ElementCraft",
@@ -274,7 +300,14 @@
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "chemistry",
+    "chemistry-lab",
+    "periodic-table",
+    "periodic-table-database",
+    "periodic-table-of-elements",
+    "website"
+   ]
   },
   {
    "name": "material-clock",
@@ -292,7 +325,12 @@
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "app",
+    "finder",
+    "material-design-3-expressive",
+    "website"
+   ]
   },
   {
    "name": "Techy-404-Error-Page",
