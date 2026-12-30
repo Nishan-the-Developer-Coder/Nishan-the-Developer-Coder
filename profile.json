@@ -8,12 +8,12 @@
   "iconFill": true,
   "order": [
     "hero",
+    "wave",
     "buttons",
     "stats",
     "projects",
     "stack",
     "streak",
-    "wave",
     "about",
     "socials"
   ],
@@ -21,7 +21,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
+    "subtitle": "Vibe Coder • I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
@@ -39,7 +39,7 @@
       },
       {
         "icon": "network_intelligence",
-        "label": "Vibe coding"
+        "label": "Vibe Coder"
       }
     ]
   },
