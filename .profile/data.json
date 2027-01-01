@@ -1,5 +1,5 @@
 {
- "key": "25fb7566",
+ "key": "fdeb1009",
  "stars": 3,
  "contributions": 212,
  "repos": 12,
@@ -125,14 +125,18 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 7,
+  "current": 0,
   "longest": 7
  },
  "pins": [
